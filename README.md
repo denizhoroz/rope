@@ -1,8 +1,7 @@
-<div>
-<p>~~~~~~~~~~~~~~~~~~</p>
-<p> ~~~~ rope ~ agent ~~~~</p>
-<p>  ~~~~~~~~~~~~~~~~~~</p>
+<div> 
   
-~ smallest AI harness build in C
-~ just over 21 kilobytes
-</div>
+  #### rope agent
+
+~ smallest AI harness build in C <br>
+~ just over 21 kilobytes</div>
+
